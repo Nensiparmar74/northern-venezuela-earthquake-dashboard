@@ -119,7 +119,7 @@ Analysis & Insights
 
 ### 🖥 Main Dashboard
 
-<img src="Screenshots/Dashboard Overview.png" width="100%">
+<img src="Screenshot 2026-06-27 184327.png" width="100%">
 
 ---
 
