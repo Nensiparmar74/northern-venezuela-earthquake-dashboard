@@ -114,6 +114,11 @@ Analysis & Insights
 ```
 
 ---
+## Dashboard File
+
+Download/View Power BI file:
+
+📊 `PowerBI/Retail_Sales_Dashboard.pbix`
 
 ## 📸 Dashboard Preview
 
@@ -139,31 +144,15 @@ Analysis & Insights
 ## 📁 Repository Structure
 
 ```text
-Northern-Venezuela-Earthquake-Dashboard
+📁 Repository
 │
+├── NORTHERN VENEZUELA EARTHQUAKE DASHBOARD 2026.pbix
+├── NORTHERN VENEZUELA EARTHQUAKE DASHBOARD 2026.pdf
 ├── README.md
-├── Northern_Venezuela_Earthquake_Dashboard.pbix
-│
-├── Dataset
-│   └── Northern_Venezuela_Earthquake_Data.csv
-│
-├── Report
-│   └── Northern_Venezuela_Earthquake_Dashboard_Report.pdf
-│
-└── Screenshots
-    ├── Dashboard Overview.png
-    ├── KPI Cards.png
-    ├── Filters.png
-    ├── Epicenter Map.png
-    ├── Timeline.png
-    ├── Damage Severity.png
-    ├── Recovery Status.png
-    ├── Regional Risk Index.png
-    ├── Emergency Response.png
-    ├── Infrastructure Impact.png
-    ├── Regional Power Outages.png
-    ├── Data Model.png
-    └── Workflow.png
+├── Screenshot 2026-06-27 184327.png
+├── Screenshot 2026-06-27 184339.png
+├── Screenshot 2026-06-27 194045.png
+└── Screenshot 2026-06-28 195103.png
 ```
 
 ---
